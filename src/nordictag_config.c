@@ -1,4 +1,4 @@
-#include "smarttag_config.h"
+#include "nordictag_config.h"
 
 #include <zephyr/settings/settings.h>
 #include <zephyr/logging/log.h>

@@ -1,4 +1,4 @@
-#include "smarttag_battery.h"
+#include "nordictag_battery.h"
 
 #include <zephyr/kernel.h>
 #include <zephyr/drivers/adc.h>

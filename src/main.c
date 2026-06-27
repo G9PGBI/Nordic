@@ -1,9 +1,9 @@
 #include <zephyr/kernel.h>
 #include <zephyr/logging/log.h>
 
-#include "smarttag_ble.h"
-#include "smarttag_battery.h"
-#include "smarttag_config.h"
+#include "nordictag_ble.h"
+#include "nordictag_battery.h"
+#include "nordictag_config.h"
 
 LOG_MODULE_REGISTER(smarttag_main, LOG_LEVEL_INF);
 
