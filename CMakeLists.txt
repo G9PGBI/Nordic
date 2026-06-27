@@ -5,7 +5,7 @@ project(Nordic)
 
 target_sources(app PRIVATE
     src/main.c
-    src/smarttag_ble.c
-    src/smarttag_battery.c
-    src/smarttag_config.c
+    src/nordictag_ble.c
+    src/nordictag_battery.c
+    src/nordictag_config.c
 )
